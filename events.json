@@ -5,18 +5,6 @@
    "location": "LaVida",
    "description": "",
    "start": {
-    "dateTime": "2026-11-16T12:15:00+01:00"
-   },
-   "end": {
-    "dateTime": "2026-11-16T13:00:00+01:00"
-   },
-   "htmlLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Aqua+Reha&dates=20261116T111500Z%2F20261116T120000Z&location=LaVida"
-  },
-  {
-   "summary": "Aqua Reha",
-   "location": "LaVida",
-   "description": "",
-   "start": {
     "dateTime": "2026-11-23T12:15:00+01:00"
    },
    "end": {
@@ -47,6 +35,18 @@
     "dateTime": "2026-12-07T13:00:00+01:00"
    },
    "htmlLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Aqua+Reha&dates=20261207T111500Z%2F20261207T120000Z&location=LaVida"
+  },
+  {
+   "summary": "Aqua Reha",
+   "location": "LaVida",
+   "description": "",
+   "start": {
+    "dateTime": "2026-12-14T12:15:00+01:00"
+   },
+   "end": {
+    "dateTime": "2026-12-14T13:00:00+01:00"
+   },
+   "htmlLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Aqua+Reha&dates=20261214T111500Z%2F20261214T120000Z&location=LaVida"
   }
  ]
 }
