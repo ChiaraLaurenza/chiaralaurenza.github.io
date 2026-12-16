@@ -14,14 +14,15 @@
 
     // home: VHS dance classes
     'Dance Classes at the VHS': { de: 'Tanzkurse an der VHS', it: 'Corsi di danza alla VHS' },
+    'from March 2027': { de: 'ab März 2027', it: 'da marzo 2027' },
     'Register →': { de: 'Anmeldung →', it: 'Iscrizione →' },
     'Register at the VHS →': { de: 'Zur Anmeldung bei der VHS →', it: 'Iscriviti alla VHS →' },
     'From March 2027 I teach two weekly dance classes at the VHS im Norden des Landkreises München, in Garching and Ismaning. Both classes are for dancers with intermediate to advanced level who already have dance experience and want to build on it.': {
       de: 'Ab März 2027 unterrichte ich zwei wöchentliche Tanzkurse an der VHS im Norden des Landkreises München, in Garching und Ismaning. Die beiden Tanzkurse sind keine Anfängerkurse: Sie richten sich an Teilnehmende mit mittlerem bis fortgeschrittenem Niveau, die schon Tanzerfahrung mitbringen und darauf aufbauen möchten.',
       it: 'Da marzo 2027 insegno due corsi settimanali di danza alla VHS im Norden des Landkreises München, a Garching e Ismaning. Entrambi i corsi sono pensati per chi ha un livello intermedio o avanzato, ha già esperienza di danza e vuole crescere ancora.'
     },
-    'Garching · Tuesdays, 4:45–5:45 pm': { de: 'Garching · dienstags, 16:45–17:45 Uhr', it: 'Garching · martedì, 16:45–17:45' },
-    'Ismaning · Fridays, 4:30–5:30 pm': { de: 'Ismaning · freitags, 16:30–17:30 Uhr', it: 'Ismaning · venerdì, 16:30–17:30' },
+    'From March 2027 · Garching · Tuesdays, 4:45–5:45 pm': { de: 'Ab März 2027 · Garching · dienstags, 16:45–17:45 Uhr', it: 'Da marzo 2027 · Garching · martedì, 16:45–17:45' },
+    'From March 2027 · Ismaning · Fridays, 4:30–5:30 pm': { de: 'Ab März 2027 · Ismaning · freitags, 16:30–17:30 Uhr', it: 'Da marzo 2027 · Ismaning · venerdì, 16:30–17:30' },
     'Been dancing for a while and want more than the basics? Here we mix hip-hop grooves with house footwork and Afro. After the warm-up we work on technique, musicality and groove, and put it all together in a challenging choreography to current tracks. Less talking, more dancing!': {
       de: 'Du tanzt schon eine Weile und willst mehr als Grundschritte? Hier mischen wir Hip-Hop-Grooves mit House-Footwork und Afro. Nach dem Warm-up arbeiten wir an Technik, Musicality und Groove und setzen alles in einer anspruchsvollen Choreo zu aktuellen Tracks um. Wenig reden, viel tanzen!',
       it: 'Balli già da un po’ e vuoi andare oltre i passi base? Qui mescoliamo groove hip-hop, footwork house e afro. Dopo il riscaldamento lavoriamo su tecnica, musicalità e groove, e mettiamo tutto insieme in una coreografia impegnativa su brani attuali. Poche parole, tanto ballo!'
