@@ -12,7 +12,39 @@
     'Contact': { de: 'Kontakt', it: 'Contatti' },
     'Munich · 2026': { de: 'München · 2026', it: 'Monaco di Baviera · 2026' },
 
+    // home: VHS dance classes
+    'Dance Classes at the VHS': { de: 'Tanzkurse an der VHS', it: 'Corsi di danza alla VHS' },
+    'from March 2027': { de: 'ab März 2027', it: 'da marzo 2027' },
+    'Register →': { de: 'Anmeldung →', it: 'Iscrizione →' },
+    'Register at the VHS →': { de: 'Zur Anmeldung bei der VHS →', it: 'Iscriviti alla VHS →' },
+    'From March 2027 I teach two weekly dance classes at the VHS im Norden des Landkreises München, north of Munich: a hip-hop, house and Afro class in Garching and a commercial dance class with jazz influences in Ismaning. Both classes are for dancers with intermediate to advanced level who already have dance experience and want to build on it.': {
+      de: 'Ab März 2027 unterrichte ich zwei wöchentliche Tanzkurse an der VHS im Norden des Landkreises München: einen Hip-Hop-Kurs mit House und Afro in Garching und einen Commercial-Dance-Kurs mit Jazz-Einflüssen in Ismaning. Die beiden Tanzkurse sind keine Anfängerkurse: Sie richten sich an Teilnehmende mit mittlerem bis fortgeschrittenem Niveau, die schon Tanzerfahrung mitbringen und darauf aufbauen möchten.',
+      it: 'Da marzo 2027 insegno due corsi settimanali di danza alla VHS im Norden des Landkreises München, a nord di Monaco: un corso di hip-hop, house e afro a Garching e un corso di commercial dance con influenze jazz a Ismaning. Entrambi i corsi sono pensati per chi ha un livello intermedio o avanzato, ha già esperienza di danza e vuole crescere ancora.'
+    },
+    'From March 2027 · Garching · Tuesdays, 4:45–5:45 pm': { de: 'Ab März 2027 · Garching · dienstags, 16:45–17:45 Uhr', it: 'Da marzo 2027 · Garching · martedì, 16:45–17:45' },
+    'From March 2027 · Ismaning · Fridays, 4:30–5:30 pm': { de: 'Ab März 2027 · Ismaning · freitags, 16:30–17:30 Uhr', it: 'Da marzo 2027 · Ismaning · venerdì, 16:30–17:30' },
+    'Been dancing for a while and want more than the basics? Here we mix hip-hop grooves with house footwork and Afro. After the warm-up we work on technique, musicality and groove, and put it all together in a challenging choreography to current tracks. Less talking, more dancing!': {
+      de: 'Du tanzt schon eine Weile und willst mehr als Grundschritte? Hier mischen wir Hip-Hop-Grooves mit House-Footwork und Afro. Nach dem Warm-up arbeiten wir an Technik, Musicality und Groove und setzen alles in einer anspruchsvollen Choreo zu aktuellen Tracks um. Wenig reden, viel tanzen!',
+      it: 'Balli già da un po’ e vuoi andare oltre i passi base? Qui mescoliamo groove hip-hop, footwork house e afro. Dopo il riscaldamento lavoriamo su tecnica, musicalità e groove, e mettiamo tutto insieme in una coreografia impegnativa su brani attuali. Poche parole, tanto ballo!'
+    },
+    'For teens from 16 and adults with dance experience: you have danced regularly for at least a year (e.g. hip-hop, jazz or commercial) and can remember step sequences well. Not a beginners’ class.': {
+      de: 'Für Jugendliche ab 16 und Erwachsene mit Tanzerfahrung: Du hast mindestens ein Jahr regelmäßig getanzt (z. B. Hip-Hop, Jazz oder Commercial) und kannst dir Schrittfolgen gut merken. Kein Einsteigerkurs.',
+      it: 'Per ragazzi dai 16 anni e adulti con esperienza di danza: hai ballato regolarmente per almeno un anno (ad es. hip-hop, jazz o commercial) e memorizzi facilmente le sequenze di passi. Non è un corso per principianti.'
+    },
+    'Lights on, music loud: commercial dance is the style of music videos and big shows. After the warm-up we train technique and expression and learn a choreography to current pop and R&B songs with influences from jazz, hip-hop and contemporary. At the end we perform it as if on stage, with no audience, just for us. The perfect start to the weekend!': {
+      de: 'Licht an, Musik laut: Commercial Dance ist der Style aus Musikvideos und großen Shows. Nach dem Warm-up trainieren wir Technik und Ausdruck und lernen eine Choreo zu aktuellen Pop- und R&B-Songs mit Einflüssen aus Jazz, Hip-Hop und Contemporary. Zum Schluss performen wir die Choreo wie auf einer Bühne, ganz ohne Publikum, nur für uns. Der perfekte Start ins Wochenende!',
+      it: 'Luci accese, musica alta: il commercial dance è lo stile dei video musicali e dei grandi show. Dopo il riscaldamento alleniamo tecnica ed espressività e impariamo una coreografia su brani pop e R&B attuali, con influenze jazz, hip-hop e contemporary. Alla fine la eseguiamo come su un palco, senza pubblico, solo per noi. L’inizio perfetto del weekend!'
+    },
+    'For teens from 16 and adults with dance experience: you have danced regularly for at least a year (e.g. jazz, hip-hop or contemporary) and can remember step sequences well. Not a beginners’ class.': {
+      de: 'Für Jugendliche ab 16 und Erwachsene mit Tanzerfahrung: Du hast mindestens ein Jahr regelmäßig getanzt (z. B. Jazz, Hip-Hop oder Contemporary) und kannst dir Schrittfolgen gut merken. Kein Einsteigerkurs.',
+      it: 'Per ragazzi dai 16 anni e adulti con esperienza di danza: hai ballato regolarmente per almeno un anno (ad es. jazz, hip-hop o contemporary) e memorizzi facilmente le sequenze di passi. Non è un corso per principianti.'
+    },
+    'Bring: light sneakers, socks, water and comfortable clothes.': {
+      de: 'Mitbringen: leichte Sneaker, Socken, Wasser und bequeme Kleidung.',
+      it: 'Da portare: sneaker leggere, calzini, acqua e abbigliamento comodo.'
+    },
     // home
+    'Chiara Laurenza · Dance Classes in Garching & Ismaning: Hip-Hop, House, Afro, Commercial Dance': { de: 'Chiara Laurenza · Tanzkurse in Garching & Ismaning: Hip-Hop, House, Afro, Commercial Dance', it: 'Chiara Laurenza · Corsi di danza a Garching e Ismaning: hip-hop, house, afro, commercial dance' },
     'Chiara Laurenza · Chiara Laurenza': { de: 'Chiara Laurenza', it: 'Chiara Laurenza' },
     'Dancer & Painter · Munich': { de: 'Tänzerin & Malerin · München', it: 'Danzatrice & Pittrice · Monaco' },
     'Dance.': { de: 'Tanzen.', it: 'Danza.' },
