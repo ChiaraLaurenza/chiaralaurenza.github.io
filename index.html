@@ -281,6 +281,18 @@
     .intro-strip { flex-direction:column; align-items:flex-start; padding:40px 24px; }
   }
 
+  /* VHS CLASSES */
+  .classes-intro { font-size:0.95rem; line-height:1.7; color:#444; font-weight:300; max-width:720px; margin-bottom:40px; }
+  .class-grid { display:grid; grid-template-columns:1fr 1fr; gap:48px; }
+  .class-card { border-top:2px solid var(--black); padding-top:24px; display:flex; flex-direction:column; }
+  .class-meta { font-size:0.62rem; letter-spacing:2.5px; text-transform:uppercase; font-weight:600; color:var(--red); margin-bottom:12px; }
+  .class-card h3 { font-family:'Playfair Display', serif; font-size:1.5rem; font-weight:400; line-height:1.25; margin-bottom:16px; }
+  .class-card p { font-size:0.9rem; line-height:1.7; color:#444; font-weight:300; margin-bottom:12px; }
+  .class-card .class-note { font-size:0.8rem; color:#666; }
+  .class-card .btn { align-self:flex-start; margin-top:auto; text-decoration:none; }
+  .class-card .class-note:last-of-type { margin-bottom:24px; }
+  @media(max-width:800px){ .class-grid { grid-template-columns:1fr; gap:40px; } }
+
   /* WORK GRID */
   .work-section { padding:72px 48px 100px; }
   .section-header-row {
@@ -450,6 +462,33 @@
 </section>
 
 <main class="sheet">
+
+<!-- VHS CLASSES -->
+<section class="work-section" id="classes">
+  <div class="section-header-row reveal">
+    <h2>Dance Classes at the VHS</h2>
+    <a href="https://www.vhs-nord.de/" target="_blank" rel="noopener">Register &rarr;</a>
+  </div>
+  <p class="classes-intro reveal">From March 2027 I teach two weekly dance classes at the VHS im Norden des Landkreises München, in Garching and Ismaning. Both classes are for dancers with intermediate to advanced level who already have dance experience and want to build on it.</p>
+  <div class="class-grid">
+    <article class="class-card reveal">
+      <span class="class-meta">Garching · Tuesdays, 4:45–5:45 pm</span>
+      <h3>Urban Grooves: Hip-Hop, House &amp; Afro</h3>
+      <p>Been dancing for a while and want more than the basics? Here we mix hip-hop grooves with house footwork and Afro. After the warm-up we work on technique, musicality and groove, and put it all together in a challenging choreography to current tracks. Less talking, more dancing!</p>
+      <p class="class-note">For teens from 16 and adults with dance experience: you have danced regularly for at least a year (e.g. hip-hop, jazz or commercial) and can remember step sequences well. Not a beginners’ class.</p>
+      <p class="class-note">Bring: light sneakers, socks, water and comfortable clothes.</p>
+      <a class="btn btn-outline" href="https://www.vhs-nord.de/" target="_blank" rel="noopener">Register at the VHS &rarr;</a>
+    </article>
+    <article class="class-card reveal">
+      <span class="class-meta">Ismaning · Fridays, 4:30–5:30 pm</span>
+      <h3>Commercial Dance: Choreo &amp; Performance</h3>
+      <p>Lights on, music loud: commercial dance is the style of music videos and big shows. After the warm-up we train technique and expression and learn a choreography to current pop and R&amp;B songs with influences from jazz, hip-hop and contemporary. At the end we perform it as if on stage, with no audience, just for us. The perfect start to the weekend!</p>
+      <p class="class-note">For teens from 16 and adults with dance experience: you have danced regularly for at least a year (e.g. jazz, hip-hop or contemporary) and can remember step sequences well. Not a beginners’ class.</p>
+      <p class="class-note">Bring: light sneakers, socks, water and comfortable clothes.</p>
+      <a class="btn btn-outline" href="https://www.vhs-nord.de/" target="_blank" rel="noopener">Register at the VHS &rarr;</a>
+    </article>
+  </div>
+</section>
 
 <!-- UPCOMING -->
 <section class="work-section" id="upcoming" data-hide-if-empty hidden>
