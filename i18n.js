@@ -17,9 +17,9 @@
     'from March 2027': { de: 'ab März 2027', it: 'da marzo 2027' },
     'Register →': { de: 'Anmeldung →', it: 'Iscrizione →' },
     'Register at the VHS →': { de: 'Zur Anmeldung bei der VHS →', it: 'Iscriviti alla VHS →' },
-    'From March 2027 I teach two weekly dance classes at the VHS im Norden des Landkreises München, in Garching and Ismaning. Both classes are for dancers with intermediate to advanced level who already have dance experience and want to build on it.': {
-      de: 'Ab März 2027 unterrichte ich zwei wöchentliche Tanzkurse an der VHS im Norden des Landkreises München, in Garching und Ismaning. Die beiden Tanzkurse sind keine Anfängerkurse: Sie richten sich an Teilnehmende mit mittlerem bis fortgeschrittenem Niveau, die schon Tanzerfahrung mitbringen und darauf aufbauen möchten.',
-      it: 'Da marzo 2027 insegno due corsi settimanali di danza alla VHS im Norden des Landkreises München, a Garching e Ismaning. Entrambi i corsi sono pensati per chi ha un livello intermedio o avanzato, ha già esperienza di danza e vuole crescere ancora.'
+    'From March 2027 I teach two weekly dance classes at the VHS im Norden des Landkreises München, north of Munich: a hip-hop, house and Afro class in Garching and a commercial dance class with jazz influences in Ismaning. Both classes are for dancers with intermediate to advanced level who already have dance experience and want to build on it.': {
+      de: 'Ab März 2027 unterrichte ich zwei wöchentliche Tanzkurse an der VHS im Norden des Landkreises München: einen Hip-Hop-Kurs mit House und Afro in Garching und einen Commercial-Dance-Kurs mit Jazz-Einflüssen in Ismaning. Die beiden Tanzkurse sind keine Anfängerkurse: Sie richten sich an Teilnehmende mit mittlerem bis fortgeschrittenem Niveau, die schon Tanzerfahrung mitbringen und darauf aufbauen möchten.',
+      it: 'Da marzo 2027 insegno due corsi settimanali di danza alla VHS im Norden des Landkreises München, a nord di Monaco: un corso di hip-hop, house e afro a Garching e un corso di commercial dance con influenze jazz a Ismaning. Entrambi i corsi sono pensati per chi ha un livello intermedio o avanzato, ha già esperienza di danza e vuole crescere ancora.'
     },
     'From March 2027 · Garching · Tuesdays, 4:45–5:45 pm': { de: 'Ab März 2027 · Garching · dienstags, 16:45–17:45 Uhr', it: 'Da marzo 2027 · Garching · martedì, 16:45–17:45' },
     'From March 2027 · Ismaning · Fridays, 4:30–5:30 pm': { de: 'Ab März 2027 · Ismaning · freitags, 16:30–17:30 Uhr', it: 'Da marzo 2027 · Ismaning · venerdì, 16:30–17:30' },
@@ -44,6 +44,7 @@
       it: 'Da portare: sneaker leggere, calzini, acqua e abbigliamento comodo.'
     },
     // home
+    'Chiara Laurenza · Dance Classes in Garching & Ismaning: Hip-Hop, House, Afro, Commercial Dance': { de: 'Chiara Laurenza · Tanzkurse in Garching & Ismaning: Hip-Hop, House, Afro, Commercial Dance', it: 'Chiara Laurenza · Corsi di danza a Garching e Ismaning: hip-hop, house, afro, commercial dance' },
     'Chiara Laurenza · Chiara Laurenza': { de: 'Chiara Laurenza', it: 'Chiara Laurenza' },
     'Dancer & Painter · Munich': { de: 'Tänzerin & Malerin · München', it: 'Danzatrice & Pittrice · Monaco' },
     'Dance.': { de: 'Tanzen.', it: 'Danza.' },
